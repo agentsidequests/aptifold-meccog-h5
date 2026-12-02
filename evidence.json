@@ -1,0 +1,811 @@
+{
+  "hypothesis": "In some types of non-Alzheimer's, non-aged human brain cells, for example astrocytes, APOE4 disruption of lipid metabolism, compared with APOE3, results in impaired late endosome/lysosome function.",
+  "columns": [
+    "Hypothesis",
+    "DOI",
+    "Paper/source type",
+    "PubMed ID",
+    "Paper/Finding ID",
+    "Finding description",
+    "Finding quote",
+    "Finding summary",
+    "Finding relevance",
+    "Experimental system",
+    "Data location",
+    "Effect size",
+    "Effect size provenance",
+    "P value",
+    "P value provenance",
+    "Sample size",
+    "Sample size provenance",
+    "Directness class",
+    "Directness strength"
+  ],
+  "records": [
+    {
+      "cells": {
+        "DOI": "10.1016/j.stem.2026.08.001",
+        "Paper/source type": "PubMed published",
+        "PubMed ID": "42636814",
+        "Paper/Finding ID": "P1"
+      },
+      "links": {
+        "DOI": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13528747/"
+      },
+      "notes": [
+        {
+          "columns": [
+            "Paper/Finding ID"
+          ],
+          "text": "Cholesterol dysregulation in APOE4 astrocytes promotes α-synuclein pathology in miBrains\n\nHuman iPSC-derived APOE3/3 and APOE4/4 isogenic astrocyte monocultures."
+        }
+      ]
+    },
+    {
+      "cells": {
+        "Paper/Finding ID": "P1.F1",
+        "Finding description": "Mean fluorescence from lysosomal DQ-BSA cleavage was lower in APOE4/4 than in matched APOE3/3 astrocytes in donor pair 1.",
+        "Finding quote": "DQ-BSA signal",
+        "Finding summary": "(APOE3/3 → APOE4/4) → (lower mean DQ-BSA fluorescence in viable cells)",
+        "Finding relevance": 0.87,
+        "Experimental system": "AG09173 isogenic pair. Donor unaffected and aged 75 at collection. Biological age of the differentiated cells was unmeasured.",
+        "Data location": "Fig. 4D, donor 1",
+        "Effect size": "~27%",
+        "Effect size provenance": "estimated_from_figure",
+        "P value": 0.0032,
+        "P value provenance": "printed_in_text",
+        "Sample size": 3,
+        "Sample size provenance": "supplement_only",
+        "Directness class": 2,
+        "Directness strength": "3 moderate"
+      },
+      "links": {
+        "Data location": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13528747/#F4"
+      },
+      "notes": [
+        {
+          "columns": [
+            "Finding description",
+            "Directness class"
+          ],
+          "text": "Three observations per genotype in the source workbook. Two-sided unpaired t-test. The Source audit tab shows the separately calculated percent reduction."
+        },
+        {
+          "columns": [
+            "Effect size"
+          ],
+          "text": "Lower DQ-BSA fluorescence in donor pair 1. APOE3/3 ≈100 and APOE4/4 ≈73 normalized mean units. The deposited values give a 26.7% reduction.\n\nFig. 4D\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC13528747/#F4"
+        }
+      ]
+    },
+    {
+      "cells": {
+        "Paper/Finding ID": "P1.F2",
+        "Finding description": "Mean DQ-BSA fluorescence was lower in APOE4/4 than in the APOE3/3 comparator in the second plotted isogenic pair.",
+        "Finding quote": "DQ-BSA signal",
+        "Finding summary": "(APOE3/3 → APOE4/4) → (lower mean DQ-BSA fluorescence in viable cells)",
+        "Finding relevance": 0.87,
+        "Experimental system": "Second isogenic pair. Results text and data say donor 2 (KOLF2.1J). Fig. 4D and preprint Fig. 3D label donor 3 (ADRC5 in final methods). Exact donor identity is unresolved.",
+        "Data location": "Fig. 4D, second pair",
+        "Effect size": "~45%",
+        "Effect size provenance": "estimated_from_figure",
+        "P value": "<0.0001",
+        "P value provenance": "printed_in_text",
+        "Sample size": 4,
+        "Sample size provenance": "supplement_only",
+        "Directness class": 2,
+        "Directness strength": "3 moderate"
+      },
+      "links": {
+        "Data location": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13528747/#F4"
+      },
+      "notes": [
+        {
+          "columns": [
+            "Finding description",
+            "Directness class"
+          ],
+          "text": "Four observations per genotype in the second pair in the source workbook. Two-sided unpaired t-test. Keep both donor labels visible."
+        },
+        {
+          "columns": [
+            "Experimental system"
+          ],
+          "text": "The preprint is the earlier version of this study. Both figures use donor 3. It is one experiment plus a publication-version check."
+        },
+        {
+          "columns": [
+            "Effect size"
+          ],
+          "text": "Lower DQ-BSA fluorescence in the second pair, ≈100 versus ≈55 normalized mean units. The data give a 45.3% reduction. The graphic labels the pair donor #3. The paper text and workbook say #2.\n\nFig. 4D\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC13528747/#F4"
+        }
+      ]
+    },
+    {
+      "cells": {
+        "Paper/Finding ID": "P1.F3",
+        "Finding description": "Dextran-normalized DQ-BSA fluorescence was lower in untreated APOE4/4 astrocytes than in APOE3/3 astrocytes by time-course area under the curve.",
+        "Finding quote": "dextran normalization",
+        "Finding summary": "(APOE3/3 → APOE4/4) → (lower dextran-normalized proteolysis reporter)",
+        "Finding relevance": 0.9,
+        "Experimental system": "AG09173 isogenic astrocytes per the default-donor rule. The plotted and deposited time series cover 0–12 hours. The legend mentions 24 hours.",
+        "Data location": "Fig. S4E",
+        "Effect size": "~30%",
+        "Effect size provenance": "estimated_from_figure",
+        "P value": 0.0098,
+        "P value provenance": "printed_in_text",
+        "Sample size": 4,
+        "Sample size provenance": "supplement_only",
+        "Directness class": 2,
+        "Directness strength": "3 moderate"
+      },
+      "links": {
+        "Data location": "https://ars.els-cdn.com/content/image/1-s2.0-S1934590926003024-mmc1.pdf#page=8"
+      },
+      "notes": [
+        {
+          "columns": [
+            "Finding description",
+            "Directness class"
+          ],
+          "text": "Four deposited traces per untreated genotype. Two-way ANOVA with Fisher’s LSD. The normalization addresses differences in uptake and compartment burden without directly measuring individual lysosomes."
+        },
+        {
+          "columns": [
+            "Effect size"
+          ],
+          "text": "Lower dextran-normalized DQ-BSA AUC in untreated APOE4/4. The bars are ≈22 for APOE3/3 and ≈15 for APOE4/4. The plotted timeline ends at 12 h and the legend says 24 h. The deposited tab lacks an explicit dextran denominator, so the estimate uses the published AUC bars.\n\nFig. S4E\nhttps://ars.els-cdn.com/content/image/1-s2.0-S1934590926003024-mmc1.pdf#page=8"
+        }
+      ]
+    },
+    {
+      "cells": {
+        "Paper/Finding ID": "P1.F4",
+        "Finding description": "In APOE4/4 astrocytes, 2-hydroxypropyl-β-cyclodextrin increased DQ-BSA cleavage versus control, with lower neutral lipid staining in a separate panel.",
+        "Finding quote": "increased lysosomal proteolysis",
+        "Finding summary": "(cholesterol-mobilizing intervention) → (higher proteolysis reporter)",
+        "Finding relevance": 0.98,
+        "Experimental system": "AG09173 APOE4/4 human iPSC-derived astrocytes compared within genotype. Lipid and activity assays used separate experiments.",
+        "Data location": "Fig. 5B, bottom, with 5C",
+        "Effect size": "~90%",
+        "Effect size provenance": "estimated_from_figure",
+        "P value": 0.0002,
+        "P value provenance": "printed_in_text",
+        "Sample size": 4,
+        "Sample size provenance": "printed_in_text",
+        "Directness class": 2,
+        "Directness strength": "3 moderate"
+      },
+      "links": {
+        "Data location": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13528747/#F5"
+      },
+      "notes": [
+        {
+          "columns": [
+            "Finding description",
+            "Directness class"
+          ],
+          "text": "P and n refer to the Fig. 5B proteolysis result. Companion neutral-lipid signal in 5C: p = 0.0013, n = 6. The intervention could alter other membrane properties."
+        },
+        {
+          "columns": [
+            "Effect size"
+          ],
+          "text": "Higher DQ-BSA AUC after 2-hydroxypropyl-β-cyclodextrin relative to APOE4/4 vehicle. The bars are ≈4.9 million and ≈9.3 million integrated-intensity × time units. The deposited 0–23 h samples give an 87.2% increase.\n\nFig. 5B lower\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC13528747/#F5"
+        }
+      ]
+    },
+    {
+      "cells": {
+        "Paper/Finding ID": "P1.F5",
+        "Finding description": "In APOE4/4 astrocytes, methyl-β-cyclodextrin increased DQ-BSA cleavage versus control, with lower neutral lipid staining in a separate panel.",
+        "Finding quote": "increased lysosomal proteolysis",
+        "Finding summary": "(second cholesterol-mobilizing intervention) → (higher proteolysis reporter)",
+        "Finding relevance": 0.95,
+        "Experimental system": "AG09173 APOE4/4 human iPSC-derived astrocytes compared within genotype.",
+        "Data location": "Fig. 5B, bottom, with 5C",
+        "Effect size": "~60%",
+        "Effect size provenance": "estimated_from_figure",
+        "P value": 0.019,
+        "P value provenance": "printed_in_text",
+        "Sample size": 4,
+        "Sample size provenance": "printed_in_text",
+        "Directness class": 2,
+        "Directness strength": "3 moderate"
+      },
+      "links": {
+        "Data location": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13528747/#F5"
+      },
+      "notes": [
+        {
+          "columns": [
+            "Finding description",
+            "Directness class"
+          ],
+          "text": "P and n refer to 5B. Companion neutral-lipid signal in 5C: p = 0.0063, n = 6. A second intervention arm within the same study."
+        },
+        {
+          "columns": [
+            "Effect size"
+          ],
+          "text": "Higher DQ-BSA AUC after methyl-β-cyclodextrin relative to APOE4/4 vehicle, ≈4.9 million to ≈7.8 million integrated-intensity × time units. The deposited 0–23 h samples give a 57.1% increase.\n\nFig. 5B lower\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC13528747/#F5"
+        }
+      ]
+    },
+    {
+      "cells": {
+        "Paper/Finding ID": "P1.F6",
+        "Finding description": "After removal of extracellular labeled α-synuclein, intracellular fluorescence decreased significantly in APOE3/3 human astrocytes by the end of the chase.",
+        "Finding quote": "significant reduction",
+        "Finding summary": "(washout in APOE3/3) → (lower intracellular cargo signal)",
+        "Finding relevance": 0.81,
+        "Experimental system": "AG09173 pair per Methods default. Human iPSC-derived astrocytes, four biological replicates. Intracellular signal integrates the cell's compartments.",
+        "Data location": "Fig. 4C, APOE3/3 chase",
+        "Effect size": "~32%",
+        "Effect size provenance": "estimated_from_figure",
+        "P value": "<0.0001",
+        "P value provenance": "printed_in_text",
+        "Sample size": 4,
+        "Sample size provenance": "printed_in_text",
+        "Directness class": 4,
+        "Directness strength": "4 weak"
+      },
+      "links": {
+        "Data location": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13528747/#F4"
+      },
+      "notes": [
+        {
+          "columns": [
+            "Finding description",
+            "Directness class"
+          ],
+          "text": "P compares 24 h versus 48 h within APOE3/3. The descriptive decrease from the deposited Figure 4C group means is 31.9%. See paired evidence row and source audit."
+        },
+        {
+          "columns": [
+            "Effect size"
+          ],
+          "text": "Lower normalized whole-cell α-synuclein fluorescence after washout in APOE3/3. At washout ≈2.43 and 24 hours later ≈1.65. The deposited values give a 31.9% decline in group means.\n\nFig. 4C\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC13528747/#F4"
+        }
+      ]
+    },
+    {
+      "cells": {
+        "Paper/Finding ID": "P1.F7",
+        "Finding description": "After removal of extracellular labeled α-synuclein, the APOE4/4 human astrocytes showed no significant decrease in intracellular fluorescence during the chase.",
+        "Finding quote": "no significant decrease",
+        "Finding summary": "(washout in APOE4/4) → (no significant decrease in intracellular cargo signal)",
+        "Finding relevance": 0.87,
+        "Experimental system": "AG09173 matched human iPSC-derived astrocytes, four biological replicates. Start-of-chase mean was slightly higher than for APOE3/3.",
+        "Data location": "Fig. 4C, APOE4/4 chase",
+        "Effect size": "~8%",
+        "Effect size provenance": "estimated_from_figure",
+        "P value": 0.694,
+        "P value provenance": "printed_in_text",
+        "Sample size": 4,
+        "Sample size provenance": "printed_in_text",
+        "Directness class": 4,
+        "Directness strength": "4 weak"
+      },
+      "links": {
+        "Data location": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13528747/#F4"
+      },
+      "notes": [
+        {
+          "columns": [
+            "Finding description",
+            "Directness class"
+          ],
+          "text": "P is within APOE4/4. The deposited means imply an 8.1% descriptive decrease. The within-group tests do not estimate a differential slope. Similar total label at washout does not establish equal delivery to lysosomes."
+        },
+        {
+          "columns": [
+            "Effect size"
+          ],
+          "text": "Lower observed normalized whole-cell α-synuclein fluorescence after washout in APOE4/4. The mean goes from ≈2.57 to ≈2.36, an 8.1% decline in the deposit. The reported within-genotype comparison was nonsignificant. A genotype-by-time test would be separate.\n\nFig. 4C\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC13528747/#F4"
+        }
+      ]
+    },
+    {
+      "cells": {
+        "Paper/Finding ID": "P1.F8",
+        "Finding description": "Cholesterol mobilization with methyl-β-cyclodextrin increased cell-associated labeled α-synuclein after ongoing exposure in APOE4/4 human astrocytes versus vehicle.",
+        "Finding quote": "increased uptake",
+        "Finding summary": "(cholesterol mobilization in APOE4/4) → (higher 24 h intracellular cargo signal)",
+        "Finding relevance": 0.84,
+        "Experimental system": "AG09173 iPSC-derived astrocyte model per Methods default. Comparison within APOE4/4, six biological replicates.",
+        "Data location": "Fig. 5E, methyl-β-cyclodextrin arm",
+        "Effect size": "~80%",
+        "Effect size provenance": "estimated_from_figure",
+        "P value": 0.0001,
+        "P value provenance": "printed_in_text",
+        "Sample size": 6,
+        "Sample size provenance": "printed_in_text",
+        "Directness class": 4,
+        "Directness strength": "4 weak"
+      },
+      "links": {
+        "Data location": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13528747/#F5"
+      },
+      "notes": [
+        {
+          "columns": [
+            "Finding description",
+            "Directness class"
+          ],
+          "text": "Fig. 5E measures uptake-associated accumulation at 24 h. The parallel 2-hydroxypropyl-β-cyclodextrin uptake arm had p = 0.0009. Fig. S5F reports more colocalization with an acidic-compartment signal after methyl-β-cyclodextrin."
+        },
+        {
+          "columns": [
+            "Effect size"
+          ],
+          "text": "Higher whole-cell α-synuclein signal after 24 h during exposure in APOE4/4 plus methyl-β-cyclodextrin versus vehicle. The normalized means are ≈0.75 and ≈1.34, giving 78.0% from the deposit. Each replicate averages five fields.\n\nFig. 5E\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC13528747/#F5"
+        }
+      ]
+    },
+    {
+      "cells": {
+        "Paper/Finding ID": "P1.F9",
+        "Finding description": "The additional donor experiment showed a higher DQ-BSA cleavage reporter signal in methyl-β-cyclodextrin-treated APOE4/4 human astrocytes versus vehicle.",
+        "Finding quote": "a second donor",
+        "Finding summary": "(cholesterol mobilization in APOE4/4) → (higher DQ-BSA reporter)",
+        "Finding relevance": 0.92,
+        "Experimental system": "Additional human iPSC astrocyte donor as described in the results. Four deposited time traces per comparator. The exact donor link stays open.",
+        "Data location": "Fig. S5C, methyl-β-cyclodextrin arm",
+        "Effect size": "~40%",
+        "Effect size provenance": "estimated_from_figure",
+        "P value": 0.0045,
+        "P value provenance": "printed_in_text",
+        "Sample size": 4,
+        "Sample size provenance": "supplement_only",
+        "Directness class": 2,
+        "Directness strength": "3 moderate"
+      },
+      "links": {
+        "Data location": "https://zenodo.org/records/21177115/files/Figure%20S5%20Raw%20Data.xlsx?download=1"
+      },
+      "notes": [
+        {
+          "columns": [
+            "Finding description",
+            "Directness class"
+          ],
+          "text": "P is reported in the main text. The deposited Fig. S5c tab shows four vehicle and four intervention time traces. This supports a reporter effect across donor models within one study. The assay combines delivery and cleavage."
+        },
+        {
+          "columns": [
+            "Effect size"
+          ],
+          "text": "Higher DQ-BSA AUC in the additional donor after methyl-β-cyclodextrin relative to APOE4/4 vehicle, ≈4.0 to ≈5.5 × 10⁷ integrated-intensity × time units. The deposited traces give a 38.9% increase. The article’s Results report p = 0.0045.\n\nFig. S5C\nhttps://ars.els-cdn.com/content/image/1-s2.0-S1934590926003024-mmc1.pdf#page=10"
+        }
+      ]
+    },
+    {
+      "cells": {
+        "DOI": "10.1016/j.celrep.2023.113183",
+        "Paper/source type": "PubMed published",
+        "PubMed ID": "37777962",
+        "Paper/Finding ID": "P2"
+      },
+      "links": {
+        "DOI": "https://scholar.dgist.ac.kr/bitstream/20.500.11750/46661/2/001088909500001.pdf#page=6"
+      },
+      "notes": [
+        {
+          "columns": [
+            "Paper/Finding ID"
+          ],
+          "text": "The opening Results assigns the main series to an AD-derived APOE4 line with isogenic correction to APOE3. The Methods identify the parent as AG10788. The paper also uses AG09173 and KOLF2.1J for specified validation panels."
+        }
+      ]
+    },
+    {
+      "cells": {
+        "Paper/Finding ID": "P2.F1",
+        "Finding description": "Cathepsin B activity was higher in APOE4 human astrocytes than in isogenic APOE3 controls.",
+        "Finding quote": "increase in cathepsin B activity",
+        "Finding summary": "(APOE3 → APOE4) → (higher cathepsin B activity)",
+        "Finding relevance": 0.85,
+        "Experimental system": "Main human astrocyte series from AG10788, a sporadic-AD-derived iPSC background with an isogenic APOE4-to-APOE3 edit. Three independent cultures.",
+        "Data location": "Fig. 3H",
+        "Effect size": "50%",
+        "Effect size provenance": "printed_in_text",
+        "P value": "<0.05",
+        "P value provenance": "visual_only",
+        "Sample size": 3,
+        "Sample size provenance": "printed_in_text",
+        "Directness class": 2,
+        "Directness strength": "3 moderate"
+      },
+      "links": {
+        "Data location": "https://scholar.dgist.ac.kr/bitstream/20.500.11750/46661/2/001088909500001.pdf#page=6"
+      },
+      "notes": [
+        {
+          "columns": [
+            "Finding description",
+            "Directness class"
+          ],
+          "text": "Prose reports approximately 50%. Fig. 3H bar heights read about 4,300 and 5,800 fluorescence units, suggesting an increase closer to one third. Original magnitude retained with a flag. Use direction for cross-paper comparison."
+        },
+        {
+          "columns": [
+            "Experimental system"
+          ],
+          "text": "Line attribution combines the opening Results with the cell-line inventory in STAR Methods."
+        },
+        {
+          "columns": [
+            "Effect size"
+          ],
+          "text": "Authors report approximately 50% higher cathepsin B activity in APOE4. The plotted means look closer to ≈4,300 and ≈5,750 arbitrary units, about a 34% increase. The cell preserves the reported value and the figure discrepancy stays visible.\n\nFig. 3H and Results\nhttps://scholar.dgist.ac.kr/bitstream/20.500.11750/46661/2/001088909500001.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "cells": {
+        "Paper/Finding ID": "P2.F2",
+        "Finding description": "APOE4 human astrocytes had a lower tandem-LC3 autolysosome-to-autophagosome reporter ratio than matched APOE3 cells.",
+        "Finding quote": "impaired autophagy flux",
+        "Finding summary": "(APOE3 → APOE4) → (lower tandem-LC3 flux ratio)",
+        "Finding relevance": 0.91,
+        "Experimental system": "Main human astrocyte series from AG10788, a sporadic-AD-derived iPSC background with an isogenic APOE4-to-APOE3 edit. Fig. 3L reports 29 observations from three independent cultures.",
+        "Data location": "Fig. 3L and 3O",
+        "Effect size": "~30%",
+        "Effect size provenance": "estimated_from_figure",
+        "P value": "<0.05",
+        "P value provenance": "visual_only",
+        "Sample size": 29,
+        "Sample size provenance": "printed_in_text",
+        "Directness class": 4,
+        "Directness strength": "4 weak"
+      },
+      "links": {
+        "Data location": "https://scholar.dgist.ac.kr/bitstream/20.500.11750/46661/2/001088909500001.pdf#page=6"
+      },
+      "notes": [
+        {
+          "columns": [
+            "Finding description",
+            "Directness class"
+          ],
+          "text": "Single star in 3O maps to p < 0.05 by Student’s t-test. Ratio is sensitive to delivery, compartment maturation and acidity. Three cultures are the independent preparation units."
+        },
+        {
+          "columns": [
+            "Experimental system"
+          ],
+          "text": "Line attribution combines the opening Results with the cell-line inventory in STAR Methods."
+        },
+        {
+          "columns": [
+            "Effect size"
+          ],
+          "text": "Lower tandem-LC3 autolysosome-to-autophagosome ratio in APOE4, ≈0.82 to ≈0.56. Fig. 3L shows representative images. Fig. 3O supplies the numerical comparison.\n\nFig. 3O\nhttps://scholar.dgist.ac.kr/bitstream/20.500.11750/46661/2/001088909500001.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "cells": {
+        "Paper/Finding ID": "P2.F3",
+        "Finding description": "In human APOE4 astrocytes, cholesterol mobilization shifted the tandem-LC3 maturation ratio upward towards the APOE3 control.",
+        "Finding quote": "restores autophagy flux",
+        "Finding summary": "(cholesterol mobilization in APOE4) → (higher tandem-LC3 maturation ratio)",
+        "Finding relevance": 0.9,
+        "Experimental system": "Isogenic human iPSC-derived astrocytes in the AG10788 main series. Figure 5A reports 6–12 observations from 2–3 independent cultures.",
+        "Data location": "Fig. 5A and 5D, methyl-β-cyclodextrin arm",
+        "Effect size": "~2x",
+        "Effect size provenance": "estimated_from_figure",
+        "P value": "N/A",
+        "P value provenance": "not_found_in_source",
+        "Sample size": "6-12",
+        "Sample size provenance": "printed_in_text",
+        "Directness class": 4,
+        "Directness strength": "4 weak"
+      },
+      "links": {
+        "Data location": "https://scholar.dgist.ac.kr/bitstream/20.500.11750/46661/2/001088909500001.pdf#page=10"
+      },
+      "notes": [
+        {
+          "columns": [
+            "Finding description",
+            "Directness class"
+          ],
+          "text": "The direction is visible in Fig. 5D and consistent with the paper's interpretation. A treatment-specific pairwise p value is not identified in the figure. The reporter measures acidic compartment maturation, not arrival and destruction of a tracked external cargo."
+        },
+        {
+          "columns": [
+            "Effect size"
+          ],
+          "text": "Higher tandem-LC3 ratio in treated versus untreated APOE4, ≈2.0 versus ≈1.0. The plotted APOE3 reference is ≈2.2. A separate pairwise p value for this treatment contrast is unavailable.\n\nFig. 5D\nhttps://scholar.dgist.ac.kr/bitstream/20.500.11750/46661/2/001088909500001.pdf#page=10"
+        }
+      ]
+    },
+    {
+      "cells": {
+        "DOI": "10.1016/j.stemcr.2021.11.007",
+        "Paper/source type": "PubMed published",
+        "PubMed ID": "34919811",
+        "Paper/Finding ID": "P3"
+      },
+      "links": {
+        "DOI": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8758949/#fig4"
+      },
+      "notes": [
+        {
+          "columns": [
+            "Paper/Finding ID"
+          ],
+          "text": "APOE2, E3, and E4 differentially modulate cellular homeostasis, cholesterol metabolism, and inflammatory response in isogenic iPSC-derived astrocytes\n\nQuiescent day-44 human iPSC astrocytes, one EBiSC donor background with one functional APOE allele in each edited line."
+        }
+      ]
+    },
+    {
+      "cells": {
+        "Paper/Finding ID": "P3.F1",
+        "Finding description": "The fraction of cells positive for the lysosomal substrate-cleavage readout did not differ significantly between isogenic APOE4 and APOE3 astrocytes. The plotted APOE4 mean was slightly higher.",
+        "Finding quote": "KO = E2 > E3 = E4",
+        "Finding summary": "(monoallelic APOE3 → monoallelic APOE4) → (no significant change in gate-positive fraction)",
+        "Finding relevance": 0.88,
+        "Experimental system": "Day-44 human iPSC astrocytes, BIONi010-C-2 (APOE3) and -C-4 (APOE4). One distinct donor and one functional APOE allele per engineered line.",
+        "Data location": "Fig. 4F",
+        "Effect size": "~6%",
+        "Effect size provenance": "estimated_from_figure",
+        "P value": "N/A",
+        "P value provenance": "not_found_in_source",
+        "Sample size": 3,
+        "Sample size provenance": "printed_in_text",
+        "Directness class": 4,
+        "Directness strength": "4 weak"
+      },
+      "links": {
+        "Data location": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8758949/#fig4"
+      },
+      "notes": [
+        {
+          "columns": [
+            "Finding description",
+            "Directness class"
+          ],
+          "text": "Fluorescent lysosomal substrate cleavage reported as percent gate-positive, normalized to APOE3. Three independent experiments; one-way ANOVA with Tukey’s test. Exact E4/E3 p value and numerical contrast absent."
+        },
+        {
+          "columns": [
+            "Effect size"
+          ],
+          "text": "The plotted APOE4 gate-positive readout is ≈106 relative to APOE3 normalized to 100. The observed increase is small and the genotype comparison was nonsignificant.\n\nFig. 4F\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC8758949/#fig4"
+        }
+      ]
+    },
+    {
+      "cells": {
+        "DOI": "10.64898/2026.05.12.724612",
+        "Paper/source type": "PubMed preprint",
+        "PubMed ID": "42182449",
+        "Paper/Finding ID": "P4"
+      },
+      "links": {
+        "DOI": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13192593/"
+      },
+      "notes": [
+        {
+          "columns": [
+            "Paper/Finding ID"
+          ],
+          "text": "Impaired lipoprotein secretion by APOE4 leads to lysosomal and mitochondrial dysfunction in human microglia\n\nIsogenic human iPSC-derived microglia in the KOLF2.1J background for Fig. 3."
+        }
+      ]
+    },
+    {
+      "cells": {
+        "Paper/Finding ID": "P4.F1",
+        "Finding description": "Baseline late-endosomal and lysosomal pH was approximately 5.15 in both APOE3/3 and APOE4/4 microglia with the ratiometric reporter.",
+        "Finding quote": "baseline LE/Ly pH did not differ",
+        "Finding summary": "(APOE3/3 → APOE4/4) → (nonsignificant baseline pH difference)",
+        "Finding relevance": 0.78,
+        "Experimental system": "KOLF2.1J isogenic human iPSC-derived microglia, unchallenged. Three wells per group and nine fields per well.",
+        "Data location": "Fig. 3G, baseline",
+        "Effect size": "N/A",
+        "Effect size provenance": "not_found_in_source",
+        "P value": "N/A",
+        "P value provenance": "not_found_in_source",
+        "Sample size": 3,
+        "Sample size provenance": "printed_in_text",
+        "Directness class": 2,
+        "Directness strength": "3 moderate"
+      },
+      "links": {
+        "Data location": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13192593/#F3"
+      },
+      "notes": [
+        {
+          "columns": [
+            "Finding description",
+            "Directness class"
+          ],
+          "text": "Baseline bracket marked ns. Approximate group levels recorded as the paper reports them. Wells are the sample unit, not donors."
+        },
+        {
+          "columns": [
+            "Effect size"
+          ],
+          "text": "Both groups are reported at approximately pH 5.15. A resolved baseline contrast is unavailable. The rounded values leave the exact difference open.\n\nFig. 3G baseline\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC13192593/#F3"
+        }
+      ]
+    },
+    {
+      "cells": {
+        "Paper/Finding ID": "P4.F2",
+        "Finding description": "After organoid-debris exposure, APOE3/3 microglia acidified from roughly pH 5.15 to 5.05, while APOE4/4 cells showed no significant within-genotype acidification.",
+        "Finding quote": "failed to do so",
+        "Finding summary": "(organoid debris in matched genotypes) → (acidification seen in APOE3/3; absent in APOE4/4)",
+        "Finding relevance": 0.84,
+        "Experimental system": "KOLF2.1J isogenic human iPSC-derived microglia. Three wells per group and nine fields per well.",
+        "Data location": "Fig. 3G, organoid-debris comparison",
+        "Effect size": "N/A",
+        "Effect size provenance": "not_found_in_source",
+        "P value": "N/A",
+        "P value provenance": "not_found_in_source",
+        "Sample size": 3,
+        "Sample size provenance": "printed_in_text",
+        "Directness class": 2,
+        "Directness strength": "3 moderate"
+      },
+      "links": {
+        "Data location": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13192593/#F3"
+      },
+      "notes": [
+        {
+          "columns": [
+            "Finding description",
+            "Directness class"
+          ],
+          "text": "The two within-genotype comparisons do not establish a genotype-by-challenge interaction. A test of that interaction is absent from the panel."
+        },
+        {
+          "columns": [
+            "Effect size"
+          ],
+          "text": "APOE3/3 fell from approximately pH 5.15 to 5.05, a decrease of about 0.10 pH units. The APOE4/4 within-genotype change was nonsignificant. The validator has no absolute pH-unit format. This result leaves the genotype-by-challenge interaction open.\n\nFig. 3G with debris\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC13192593/#F3"
+        }
+      ]
+    },
+    {
+      "cells": {
+        "Paper/Finding ID": "P4.F3",
+        "Finding description": "APOE4/4 microglia had lower DQ-BSA degradation signal than isogenic APOE3/3 microglia without lysosomal inhibitor treatment.",
+        "Finding quote": "lysosomal degradative capacity, assessed by DQ-BSA, was reduced",
+        "Finding summary": "(APOE3/3 → APOE4/4) → (lower DQ-BSA signal per punctum)",
+        "Finding relevance": 0.9,
+        "Experimental system": "KOLF2.1J isogenic human iPSC-derived microglia. Three wells per group, nine fields per well. Graph reports punctum-level intensity.",
+        "Data location": "Fig. 3H, untreated groups",
+        "Effect size": "~40%",
+        "Effect size provenance": "estimated_from_figure",
+        "P value": "<0.0001",
+        "P value provenance": "visual_only",
+        "Sample size": 3,
+        "Sample size provenance": "printed_in_text",
+        "Directness class": 2,
+        "Directness strength": "3 moderate"
+      },
+      "links": {
+        "Data location": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13192593/#F3"
+      },
+      "notes": [
+        {
+          "columns": [
+            "Finding description",
+            "Directness class"
+          ],
+          "text": "Four stars on the untreated contrast map to p < 0.0001. Wells, fields and puncta are separate sample levels. Preprint."
+        },
+        {
+          "columns": [
+            "Effect size"
+          ],
+          "text": "Lower DQ-BSA mean fluorescence per punctum in untreated APOE4, roughly 8,000 in APOE3/3 and 5,000 in APOE4/4. The estimate is coarse because the genotype bars occupy a small part of the axis.\n\nFig. 3H\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC13192593/#F3"
+        }
+      ]
+    },
+    {
+      "cells": {
+        "DOI": "10.1186/s12974-025-03470-y",
+        "Paper/source type": "PubMed published",
+        "PubMed ID": "40457456",
+        "Paper/Finding ID": "P5"
+      },
+      "links": {
+        "DOI": "https://link.springer.com/article/10.1186/s12974-025-03470-y"
+      },
+      "notes": [
+        {
+          "columns": [
+            "Paper/Finding ID"
+          ],
+          "text": "Inflammation-induced lysosomal dysfunction in human iPSC-derived microglia is exacerbated by APOE 4/4 genotype\n\nHuman iPSC-derived microglia-like cells in APOE3/3 and APOE4/4 groups. The paper's broader panel includes donor-derived and related edited lines. The basal cleavage panel displays five APOE3/3 and three APOE4/4 line-level means."
+        }
+      ]
+    },
+    {
+      "cells": {
+        "Paper/Finding ID": "P5.F1",
+        "Finding description": "In unstimulated human iPSC-derived microglia, mean fluorescence from cleavage of a self-quenched lysosomal substrate was lower in APOE4/4 than in APOE3/3.",
+        "Finding quote": "significantly lower lysosomal degradation activity",
+        "Finding summary": "(APOE3/3 → APOE4/4) → (lower mean substrate-cleavage fluorescence)",
+        "Finding relevance": 0.89,
+        "Experimental system": "Human iPSC-derived microglia. Five APOE3/3 and three APOE4/4 line means counted in Fig. 1H. Genotype groups pool distinct and related backgrounds. One to three experiments contribute to each line mean.",
+        "Data location": "Fig. 1H",
+        "Effect size": "~50%",
+        "Effect size provenance": "estimated_from_figure",
+        "P value": "<0.05",
+        "P value provenance": "visual_only",
+        "Sample size": "~3-5",
+        "Sample size provenance": "estimated_from_figure",
+        "Directness class": 2,
+        "Directness strength": "3 moderate"
+      },
+      "links": {
+        "Data location": "https://link.springer.com/article/10.1186/s12974-025-03470-y/figures/1"
+      },
+      "notes": [
+        {
+          "columns": [
+            "Finding description",
+            "Sample size",
+            "Directness class"
+          ],
+          "text": "Mann-Whitney test, single star maps to p < 0.05. The separate pH-sensitive dextran assay reported a lower signal (Fig. 1K/L, time × genotype p = 0.01). That signal can reflect substrate uptake or acidification. The cleavage reporter was not normalized to delivered substrate. Fig. S3C reports no significant genotype effect on whole-cell cholesterol."
+        },
+        {
+          "columns": [
+            "Effect size"
+          ],
+          "text": "Lower basal substrate-cleavage mean fluorescence in APOE4, ≈57,000 versus ≈119,000 in APOE3. The points are line-level means and the measurement can also depend on substrate uptake.\n\nFig. 1H\nhttps://link.springer.com/article/10.1186/s12974-025-03470-y#Fig1"
+        }
+      ]
+    },
+    {
+      "cells": {
+        "Paper/Finding ID": "P5.F2",
+        "Finding description": "The LC3-II to LC3-I ratio after blocking lysosomal degradation showed no significant APOE4/4 versus APOE3/3 difference in the basal autophagic flux comparison. The observed ratio after blockade was higher in APOE4/4.",
+        "Finding quote": "no significant differences in basal or rapamycin-induced autophagic flux",
+        "Finding summary": "(APOE3/3 → APOE4/4) → (no significant genotype difference in basal flux readout)",
+        "Finding relevance": 0.76,
+        "Experimental system": "Human iPSC-derived microglia-like cells in basal conditions. Group sizes for the exact genotype comparison in this panel are not separately specified in the caption.",
+        "Data location": "Fig. 1D",
+        "Effect size": "~35%",
+        "Effect size provenance": "estimated_from_figure",
+        "P value": "N/A",
+        "P value provenance": "not_found_in_source",
+        "Sample size": "N/A",
+        "Sample size provenance": "ambiguous_panel",
+        "Directness class": 4,
+        "Directness strength": "4 weak"
+      },
+      "links": {
+        "Data location": "https://link.springer.com/article/10.1186/s12974-025-03470-y/figures/1"
+      },
+      "notes": [
+        {
+          "columns": [
+            "Finding description",
+            "Sample size",
+            "Directness class"
+          ],
+          "text": "The authors used two-way ANOVA. Preserve the basal null without treating it as equivalence. Fig. 1E reports a separate null under rapamycin. Both are distinct from the mean substrate-cleavage measurement in Fig. 1H."
+        },
+        {
+          "columns": [
+            "Effect size"
+          ],
+          "text": "Higher observed LC3-II/LC3-I ratio in APOE4 after bafilomycin without rapamycin, ≈1.48 versus ≈1.10. The reported genotype comparison was nonsignificant. The plotted stars concern within-genotype blockade responses.\n\nFig. 1D\nhttps://link.springer.com/article/10.1186/s12974-025-03470-y#Fig1"
+        }
+      ]
+    }
+  ],
+  "method": {
+    "Who did the work": "collab",
+    "Model and version": "Aptifold Lead: gpt-6.2-sol (max)\nSide Quests 2: gpt-6.2-sol (xhigh)"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "submission_template.xlsx": {
+    "url": "https://huggingface.co/spaces/MecCog/meccog-challenge/resolve/2fc6aaaa3d0decad5c94a3efed009e481b24ba51/resources/submission_template.xlsx",
+    "bytes": 10903,
+    "sha256": "cd59aeea89c6a2a99b7095f2f90a0ebeb68c6ad16b30cd2e66299ec1c2c9c86c"
+  },
+  "validate_submission.py": {
+    "url": "https://huggingface.co/spaces/MecCog/meccog-challenge/resolve/2fc6aaaa3d0decad5c94a3efed009e481b24ba51/resources/validate_submission.py",
+    "bytes": 44953,
+    "sha256": "dd1295221041c013d8958ee186fbf51690607bd4d72242aca2934ace37909d2e"
+  },
+  "zenodo-21177115-4.xlsx": {
+    "url": "https://zenodo.org/api/records/21177115/files/Figure%204%20Raw%20Data.xlsx/content",
+    "bytes": 3732602,
+    "sha256": "89b34cf2a3d09b901f9343ef8c9c7cbe73e10b37b30f2c6c97e4652a052be4ac"
+  },
+  "zenodo-21177115-5.xlsx": {
+    "url": "https://zenodo.org/api/records/21177115/files/Figure%205%20Raw%20Data.xlsx/content",
+    "bytes": 89090,
+    "sha256": "2c07051c20c6c3f8dbd0064435e9df9f8b461e21d62608f5b2e4a23355f3c970"
+  },
+  "zenodo-21177115-S4.xlsx": {
+    "url": "https://zenodo.org/api/records/21177115/files/Figure%20S4%20Raw%20Data.xlsx/content",
+    "bytes": 1336035,
+    "sha256": "802df7826bf3e55f75dc1e32bad9ae9828aac37a5f05c80deef1e62cfa5e1a6a"
+  },
+  "zenodo-21177115-S5.xlsx": {
+    "url": "https://zenodo.org/api/records/21177115/files/Figure%20S5%20Raw%20Data.xlsx/content",
+    "bytes": 50204,
+    "sha256": "9f1b812d619b866bbad76d1ffde263764fb40ef70cd8152e84272b448a015af5"
+  }
+}
